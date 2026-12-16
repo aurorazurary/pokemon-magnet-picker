@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宝可梦冰箱贴</title>
+<link rel="icon" href="pic/6168911357211.webp">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="pick">选购<i id="nWant"></i></button>
+    <button role="tab" data-tab="own">已有<i id="nOwn"></i></button>
+    <button role="tab" data-tab="list">清单<i id="nCost"></i></button>
+  </nav>
+</header>
+<div class="bar" id="bar">
+  <input id="q" type="search" placeholder="搜索" aria-label="搜索" autocomplete="off" enterkeyhint="search">
+  <div class="row" id="modes"><button data-mode="have">已有</button><button data-mode="add">添加</button></div>
+  <div class="row regions" id="regions"></div>
+</div>
+<main id="main"></main>
+<div id="toast" role="status"></div>
+<div id="report" hidden><span>出错了</span><button id="send">提交错误</button><button id="hide">关闭</button></div>
+<dialog id="dlg"></dialog>
+<script src="report.js?v=4"></script>
+<script src="data.js?v=4"></script>
+<script src="logic.js?v=4"></script>
+<script src="app.js?v=4"></script>
+</body>
+</html>
