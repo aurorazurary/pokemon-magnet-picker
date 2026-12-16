@@ -3,6 +3,9 @@
 // @namespace    pokemon-magnet-picker
 // @version      1.0
 // @description  把选好的冰箱贴加入淘宝购物车，或读取购物车里的冰箱贴。不会付款。
+// @homepageURL  https://pokemon-magnet-picker.pages.dev/
+// @updateURL    https://pokemon-magnet-picker.pages.dev/taobao-magnets.user.js
+// @downloadURL  https://pokemon-magnet-picker.pages.dev/taobao-magnets.user.js
 // @match        https://detail.tmall.com/item.htm*
 // @match        https://cart.taobao.com/*
 // @match        https://world.taobao.com/cart/*
