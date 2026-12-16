@@ -1,6 +1,6 @@
 # 宝可梦冰箱贴
 
-挑选宝可梦 30 周年冰箱贴（预售）的网页：https://aurorazurary.github.io/pokemon-magnet-picker/
+挑选宝可梦 30 周年冰箱贴（预售）的网页：https://pokemon-magnet-picker.pages.dev/
 
 - 按地区看图挑选，已有的不再显示
 - 超出限购会提醒
