@@ -8,7 +8,7 @@
 
 ## 怎么用
 
-1. **已有**：点「添加」，把手上有的点一下，选购时就不会再出现。
+1. **已有**：点「添加」，把手上有的点一下，选购时就不会再出现。[▶ 看视频（19 秒）](https://aurorazurary.github.io/pokemon-magnet-picker/guide/owned.mp4)
 2. **选购**：点图选，再点一下取消。可以按地区看，也可以搜中文、英文、拼音。
 3. **清单**：看选了哪些、一共多少钱。超出限购会提醒。
 4. 照着清单去淘宝加购，或者用下面的脚本自动加。
@@ -19,11 +19,15 @@
 
 ### 安装
 
+[▶ 看视频（39 秒）](https://aurorazurary.github.io/pokemon-magnet-picker/guide/install.mp4)
+
 1. 用 Edge 或 Chrome 装 [Tampermonkey](https://www.tampermonkey.net/)（篡改猴）。新版浏览器要在扩展设置里打开「允许用户脚本」或「开发者模式」。
 2. 打开网页的「清单 → 脚本 → 安装脚本」，点安装。
 3. 在同一个浏览器登录淘宝。
 
 ### 购物车里已经有了
+
+[▶ 看视频（22 秒）](https://aurorazurary.github.io/pokemon-magnet-picker/guide/read-cart.mp4)
 
 1. 打开淘宝购物车，点左下角「读取购物车」。
 2. 读完点「复制」。
@@ -32,6 +36,8 @@
 购物车里的会自动选上，并标「购物车」，之后不会重复加。没装脚本的话，就在「选购」里手动点上。
 
 ### 自动加购
+
+[▶ 看视频（40 秒）](https://aurorazurary.github.io/pokemon-magnet-picker/guide/auto-add.mp4)
 
 1. 网页「清单 → 加入购物车」，会打开淘宝商品页。
 2. 点左下角「开始」，一个一个加，大概几秒一个，中途可以暂停。
@@ -62,7 +68,7 @@
 - **数据存在哪？** 只存在自己的浏览器里，不会上传。清理浏览器数据会丢，记得备份。在微信里打开的，和手机浏览器里的不互通。
 - **脚本会付款吗？** 不会，也不会删购物车里的东西。
 - **会被淘宝限制吗？** 有可能弹验证，短时间内别反复刷新购物车。介意就别用脚本，网页可以单独用。
-- **出错了？** 点「复制错误」，发到 [Issues](https://github.com/aurorazurary/pokemon-magnet-picker/issues)。里面只有冰箱贴名称、结果、时间和浏览器版本，没有账号信息。
+- **出错了？** 点「复制错误」，发到 [Issues](https://github.com/aurorazurary/pokemon-magnet-picker/issues)。里面只有冰箱贴名称、结果、时间和浏览器版本，没有账号信息。[▶ 看视频（13 秒）](https://aurorazurary.github.io/pokemon-magnet-picker/guide/report-error.mp4)
 
 ## 声明
 
